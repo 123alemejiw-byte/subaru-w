@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>4 Deportivos de Subaru — Código de ejemplo</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ff5a5f;--muted:#9aa4b2}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:linear-gradient(180deg,#071021 0%,#0b1220 100%); color:#e6eef6}
+    .container{max-width:1100px;margin:36px auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px}
+    header h1{margin:0;font-size:28px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:20px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .card img{width:100%;height:170px;object-fit:cover;border-radius:8px}
+    .title{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+    .title h2{font-size:18px;margin:0}
+    .specs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .spec{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:6px;font-size:13px;color:var(--muted)}
+    p{line-height:1.45;margin:10px 0 0 0;color:#dbe8f6}
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+    .btn{display:inline-block;margin-top:10px;padding:8px 12px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    @media (max-width:520px){header h1{font-size:20px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" stroke="#ff5a5f" stroke-width="1.5"/><path d="M6 16c1.5-3 4-6 6-6s4.5 3 6 6" stroke="#ff5a5f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h1>4 deportivos icónicos de Subaru (ejemplo de código)</h1>
+        <div style="color:var(--muted);font-size:13px">Página de ejemplo con imágenes y explicaciones en español</div>
+      </div>
+    </header>
+
+    <section class="grid">
+
+      <!-- Impreza WRX STI -->
+      <article class="card">
+        <img src="img/subaru impreza wrx sti.jpg" alt="Subaru Impreza WRX STI">
+        <div class="title"><h2>Subaru Impreza WRX STI</h2><span style="font-size:13px;color:var(--muted)">Icono rally</span></div>
+        <div class="specs">
+          <div class="spec">Motor bóxer turbo</div>
+          <div class="spec">Tracción AWD</div>
+          <div class="spec">Alta respuesta en curvas</div>
+        </div>
+        <p><strong>Explicación:</strong> El Impreza WRX STI es la versión de alto rendimiento derivada de la saga Impreza, famosa por su historia en rally. Combina un motor bóxer turbo con tracción integral simétrica, suspensión deportiva y una puesta a punto orientada a la competición. Es valorado por su equilibrio entre potencia, manejo y capacidad para rendir en pistas y carretera.</p>
+        <a class="btn" href="#" aria-disabled>Más detalles</a>
+      </article>
+
+      <!-- WRX -->
+      <article class="card">
+        <img src="img/subaru wrx.jpg" alt="Subaru WRX">
+        <div class="title"><h2>Subaru WRX</h2><span style="font-size:13px;color:var(--muted)">Deportivo compacto</span></div>
+        <div class="specs">
+          <div class="spec">Motor turbo</div>
+          <div class="spec">Opciones manual/automático</div>
+          <div class="spec">Diseño agresivo</div>
+        </div>
+        <p><strong>Explicación:</strong> El WRX es la versión orientada al rendimiento disponible para el público general, con mucha herencia del WRX STI pero a un precio y enfoque ligeramente más civiles. Ofrece buena aceleración, un chasis firme y tecnologías de asistencia que mejoran la precisión en conducción deportiva y el confort diario.</p>
+        <a class="btn" href="#" aria-disabled>Más detalles</a>
+      </article>
+
+      <!-- BRZ -->
+      <article class="card">
+        <img src="img/subaru brz.jpg" alt="Subaru BRZ">
+        <div class="title"><h2>Subaru BRZ</h2><span style="font-size:13px;color:var(--muted)">Coupé ligero</span></div>
+        <div class="specs">
+          <div class="spec">Tracción trasera</div>
+          <div class="spec">Motor bóxer atmosférico</div>
+          <div class="spec">Enfoque en manejo</div>
+        </div>
+        <p><strong>Explicación:</strong> El BRZ (desarrollado junto a Toyota como el GT86/AE86 moderno) es un coupé deportivo de tracción trasera con centro de gravedad bajo gracias al motor bóxer. Su filosofía es la de un manejo ágil y comunicación con el conductor en lugar de potencia bruta. Ideal para pista y conducción entusiasta.</p>
+        <a class="btn" href="#" aria-disabled>Más detalles</a>
+      </article>
+
+      <!-- SVX -->
+      <article class="card">
+        <img src="img/subaru svx.jpeg" alt="Subaru SVX">
+        <div class="title"><h2>Subaru SVX</h2><span style="font-size:13px;color:var(--muted)">Grand tourer clásico</span></div>
+        <div class="specs">
+          <div class="spec">V6 bóxer (único en Subaru)</div>
+          <div class="spec">Diseño de los 90</div>
+          <div class="spec">Enfoque GT</div>
+        </div>
+        <p><strong>Explicación:</strong> El SVX es un cupé grand tourer producido en los años 1990 que mostró la ambición de Subaru de entrar en un segmento más refinado. Equipado con un motor bóxer V6 y tracción total en muchas configuraciones, ofrecía confort en viajes largos y un diseño distintivo. Hoy es una pieza de colección para aficionados de la marca.</p>
+        <a class="btn" href="#" aria-disabled>Más detalles</a>
+      </article>
+
+    </section>
+
+    <footer>
+      Código de ejemplo creado para mostrar 4 deportivos de Subaru. Reemplaza las URLs de imagen por imágenes reales si las tienes.
+    </footer>
+  </div>
+</body>
+</html>
